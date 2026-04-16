@@ -1,0 +1,6 @@
+{
+  "name": "FSOS - Foodcourt Smart Ordering System",
+  "description": "A centralized, multi-vendor foodcourt management system featuring Admin controls, Vendor KDS (Kitchen Display System), and a seamless Customer QR ordering experience.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
